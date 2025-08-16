@@ -1,0 +1,29 @@
+Consumer Behavior Analysis on Sales Process Model Using Process Discovery Algorithm for the Omnichannel Distribution System
+
+
+IEEE Transaction on Social Computing,Volume:11,Issue Date:28.04.2023
+
+
+FID	
+OrderID	
+ODate	
+BehaviorStatus	
+Fulfilment	
+Style	
+SKU	
+Category	
+Size	
+ASIN	
+CourierStatus	
+Qty	
+Amount	
+shipcity	
+shipstate	
+deviceused
+Hashcode
+
+Payment Success 
+Payment Failed
+Payment Success  - Rejected by Buyer
+Payment Hold
+
